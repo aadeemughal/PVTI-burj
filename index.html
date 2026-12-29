@@ -7,8 +7,8 @@
 @media(max-width:800px){.side{display:none}.main{padding:16px}.mobile{display:flex;gap:5px;overflow:auto;padding:8px 0 15px}.mobile button{white-space:nowrap;border:0;background:#e5eef9;color:#25466e;padding:9px 12px;border-radius:9px;font-size:12px}.mobile button.active{background:#0756bd;color:white}.stats{grid-template-columns:repeat(2,1fr)}.grid2{grid-template-columns:1fr}.top h1{font-size:21px}.profile{display:none}.hero{padding:20px;min-height:165px}.hero h2{font-size:21px}.hero img{width:78px;height:78px}}
 @media(max-width:480px){.formgrid{grid-template-columns:1fr}.span2{grid-column:auto}.hero img{width:65px;height:65px}.hero p{font-size:12px}.stat .num{font-size:25px}}
 </style>
-<link rel="manifest" href="/manifest.webmanifest">
-<link rel="icon" type="image/png" href="/icons/pvtc-logo.png">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" type="image/png" href="./pvtc-logo.png">
 <meta name="theme-color" content="#08265f">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -33,7 +33,7 @@
 </script>
 <script>
 if ("serviceWorker" in navigator) {
-  window.addEventListener("load", () => navigator.serviceWorker.register("/sw.js").catch(console.error));
+  window.addEventListener("load", () => navigator.serviceWorker.register("./sw.js").catch(console.error));
 }
 </script>
 </body></html>
