@@ -1,0 +1,22 @@
+{
+  "id": "/",
+  "name": "VTI Burj Attari",
+  "short_name": "VTI Burj Attari",
+  "description": "Student admission and institute management portal for VTI Burj Attari.",
+  "lang": "en-PK",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f2f6fc",
+  "theme_color": "#08265f",
+  "icons": [
+    {
+      "src": "/icons/pvtc-logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
