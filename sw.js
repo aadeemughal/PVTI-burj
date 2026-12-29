@@ -1,4 +1,4 @@
-const CACHE = "vti-burj-attari-v2";
+const CACHE = "vti-burj-attari-v3";
 const BASE = self.registration.scope;
 const CORE = ["", "index.html", "manifest.webmanifest", "pvtc-logo.png"].map(path => new URL(path, BASE).toString());
 self.addEventListener("install", event => {
